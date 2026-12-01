@@ -1,0 +1,91 @@
+
+SQL*Loader: Release 11.2.0.2.0 - Production on Sun May 26 15:52:11 2024
+
+Copyright (c) 1982, 2009, Oracle and/or its affiliates.  All rights reserved.
+
+Control File:   plano0017.ctl
+Character Set UTF8 specified for all input.
+
+Data File:      plano0017.TXT
+  File processing option string: "str '\r\n'"
+  Bad File:     plano0017.bad
+  Discard File:  none specified
+ 
+ (Allow all discards)
+
+Number to load: ALL
+Number to skip: 0
+Errors allowed: 50
+Bind array:     64 rows, maximum of 256000 bytes
+Continuation:    none specified
+Path used:      Conventional
+
+Table TRANSACCIONES, loaded from every logical record.
+Insert option in effect for this table: APPEND
+TRAILING NULLCOLS option in effect
+
+   Column Name                  Position   Len  Term Encl Datatype
+------------------------------ ---------- ----- ---- ---- ---------------------
+TIPOMOV                             FIRST  4000   ;  O(") CHARACTER            
+                                                      O(")
+OPERACI                              NEXT     *   ;  O(") CHARACTER            
+                                                      O(")
+NUMDOC                               NEXT  4000   ;  O(") CHARACTER            
+                                                      O(")
+FECMOV                               NEXT     *   ;  O(") DATE MM/DD/YY        
+                                                      O(")
+CENORI                               NEXT  4000   ;  O(") CHARACTER            
+                                                      O(")
+CENDES                               NEXT  4000   ;  O(") CHARACTER            
+                                                      O(")
+CODPRO                               NEXT     *   ;  O(") CHARACTER            
+                                                      O(")
+UNICON                               NEXT  4000   ;  O(") CHARACTER            
+                                                      O(")
+PRECIO                               NEXT     *   ;  O(") CHARACTER            
+                                                      O(")
+NOMPRO                               NEXT  4000   ;  O(") CHARACTER            
+                                                      O(")
+CANUNI                               NEXT     *   ;  O(") CHARACTER            
+                                                      O(")
+CANKIL                               NEXT     *   ;  O(") CHARACTER            
+                                                      O(")
+AU_USUARIO                           NEXT  4000   ;  O(") CHARACTER            
+                                                      O(")
+AU_FECHA                             NEXT     *   ;  O(") DATE MM/DD/YY        
+                                                      O(")
+AU_HORA                              NEXT  4000   ;  O(") CHARACTER            
+                                                      O(")
+OBS01                                NEXT  4000   ;  O(") CHARACTER            
+                                                      O(")
+OBS02                                NEXT  4000   ;  O(") CHARACTER            
+                                                      O(")
+TRANSP                               NEXT  4000   ;  O(") CHARACTER            
+                                                      O(")
+DOMICILIO                            NEXT  4000   ;  O(") CHARACTER            
+                                                      O(")
+ZONA                                 NEXT  4000   ;  O(") CHARACTER            
+                                                      O(")
+
+value used for ROWS parameter changed from 64 to 4
+
+Table TRANSACCIONES:
+  524794 Rows successfully loaded.
+  0 Rows not loaded due to data errors.
+  0 Rows not loaded because all WHEN clauses were failed.
+  0 Rows not loaded because all fields were null.
+
+
+Space allocated for bind array:                 215328 bytes(4 rows)
+Read   buffer bytes: 1048576
+
+Total logical records skipped:          0
+Total logical records read:        524794
+Total logical records rejected:         0
+Total logical records discarded:        0
+
+Run began on Sun May 26 15:52:11 2024
+Run ended on Sun May 26 15:52:56 2024
+
+Elapsed time was:     00:00:44.90
+CPU time was:         00:00:02.59
