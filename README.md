@@ -6,6 +6,8 @@ A partir de un archivo plano con los movimientos de una comercializadora de prod
 (caso académico "RicoPollo"), se cargaron los datos en Oracle, se limpiaron y se construyó la lógica
 de base de datos en PL/SQL, con reportes en Oracle APEX.
 
+El alcance pedido está en el [enunciado del curso](docs/enunciado.pdf), material del docente de la asignatura.
+
 ## Qué se hizo
 
 - **Carga:** 524.794 registros con SQL\*Loader, sin registros rechazados en la carga final
@@ -24,7 +26,7 @@ de base de datos en PL/SQL, con reportes en Oracle APEX.
 ```
 sql/     01_esquema.sql, 02_paquete_y_triggers.sql
 carga/   control y log de SQL*Loader
-docs/    informe final, diccionario de datos y modelo relacional
+docs/    enunciado, informe final, diccionario de datos y modelo relacional
 ```
 
 ## Uso
